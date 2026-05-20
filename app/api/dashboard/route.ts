@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 
 export async function GET() {
 
-  const leads = await prisma.lead.findMany({
+  const leads = await prisma.leads.findMany({
     orderBy: {
       createdAt: "desc",
     },
