@@ -8,6 +8,5 @@ export async function GET() {
       createdAt: "desc",
     },
   });
-
   return NextResponse.json(leads);
 }
